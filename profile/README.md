@@ -24,17 +24,19 @@ Dutchman CAD is a home for open CAD tools: moving designs between programs, test
 
 | Project | What it does | Status |
 |---|---|---|
-| [**Dutchman Convert**](https://github.com/dutchman-cad/dutchman) | Converts native CAD designs (Fusion, Inventor, SolidWorks parts, FreeCAD, CATIA, Rhino, ACIS, Creo View, and STEP) into SolidCraft designs, keeping feature history, sketches, assemblies, and joints where it can. Also writes FreeCAD documents. | Early development; desktop app and command line for Windows, macOS, and Linux |
-| [**Dutchman Electronics**](https://github.com/dutchman-cad/dutchman-electronics) | Brings PCB designs from electronics CAD into SolidCraft: the board, every component's 3D model, and the copper and silkscreen, placed as an assembly. Altium first, then tscircuit, then KiCad; Fusion Electronics is TBD. | Early development; the Altium reader is in progress |
+| [**Dutchman Convert**](https://github.com/dutchman-cad/dutchman) | Converts Fusion, Inventor, SolidWorks parts and assemblies, FreeCAD, Onshape, Creo, NX, Solid Edge, Alibre Design, OpenSCAD, CATIA, Rhino, ACIS, Creo View, and STEP into SolidCraft designs, keeping editable history where it maps. Also writes experimental FreeCAD rebuild macros. See the [v0.5.0 format matrix](https://github.com/dutchman-cad/dutchman/blob/v0.5.0/docs/formats.md). | v0.5.0; desktop app and command line for Windows, macOS, and Linux |
+| [**Dutchman Electronics**](https://github.com/dutchman-cad/dutchman-electronics) | Converts Altium boards and projects, KiCad 9/10 boards, and tscircuit boards into SolidCraft assemblies with placed parts and board layers. | Electronics v0.2.0-rc.2 is bundled with Convert v0.5.0; update the module through Settings › Updates |
 | [**Fixtures**](https://dutchman-cad.github.io/fixtures/) | Small, known test files made by volunteers in the real CAD programs, from short recipes, so the readers behind Dutchman Convert can be checked against ground truth. | Collecting; volunteers welcome |
-| [**Pilot**](https://github.com/dutchman-cad/pilot) | Helps small local language models drive SolidCraft from outside the app, through SolidCraft's Assistant or any MCP client. Runs as `dutchman pilot`, or on its own. | Early beta; command line for Windows, macOS, and Linux |
+| [**Pilot**](https://github.com/dutchman-cad/pilot) | Helps small local language models drive SolidCraft and SolidCraft 98. Runs as `dutchman pilot`, or on its own. | [v0.1.0-beta.9 downloads](https://github.com/dutchman-cad/pilot/releases/tag/v0.1.0-beta.9); Windows, Linux, and Apple silicon macOS |
+| [**SolidCraft 98**](https://github.com/raykholo/solidcraft98) | Supports remote control with a tutor and can be driven by Pilot. | [v1.2 downloads](https://github.com/raykholo/solidcraft98/releases/tag/v1.2) |
+| [**Dutchman Link**](https://github.com/dutchman-cad/link) | Blender add-on. | Early prototype |
 
 ## Install
 
-- **Homebrew** (macOS, Linux): `brew install dutchman-cad/tap/dutchman` for Dutchman Convert (with `dutchman pilot`), `brew install dutchman-cad/tap/dutchman-pilot` for Pilot alone.
+- **Homebrew** (macOS, Linux): `brew install dutchman-cad/tap/dutchman` for Dutchman Convert (with `dutchman pilot`), `brew install dutchman-cad/tap/dutchman-pilot` for Pilot alone (Apple silicon only on macOS).
 - **Scoop** (Windows): `scoop bucket add dutchman-cad https://github.com/dutchman-cad/scoop-bucket`, then `scoop install dutchman-cad/dutchman` or `dutchman-cad/dutchman-pilot`.
 - **Docker** (self-host, amd64 and arm64): `docker pull ghcr.io/dutchman-cad/dutchman` runs Dutchman Convert's browser converter or a watched folder on your own server or NAS ([Docker guide](https://github.com/dutchman-cad/dutchman/blob/main/docs/docker.md)).
-- **Download**: each project's releases page has the desktop app and command-line archives.
+- **Download**: each project's releases page has the desktop app and command-line archives. [Pilot v0.1.0-beta.9](https://github.com/dutchman-cad/pilot/releases/tag/v0.1.0-beta.9) supports Windows, Linux, and Apple silicon macOS, with SolidCraft and SolidCraft 98 support.
 
 ## Principles
 
