@@ -13,7 +13,7 @@ Open tools for people who design with CAD and don't want their work locked insid
 - **Try it in a browser:** <https://dutchman-cad.github.io/demo/> · converted designs in SolidCraft's web app, including two complete 3D printers
 - **Self-host:** `docker pull ghcr.io/dutchman-cad/dutchman` · the browser converter and a watched folder on your own server or NAS (amd64 and arm64) · SolidCraft and Dutchman on one address: <https://github.com/dutchman-cad/dutchman/tree/main/examples/compose> · <https://github.com/dutchman-cad/dutchman/blob/main/docs/docker.md>
 - **Pilot:** v0.1.0-beta.9 · helps small local AI models drive SolidCraft and SolidCraft 98 · better on everyday requests that were not written with its recipes in mind · type /report in the Assistant to report a problem
-- **Fixtures:** small, known CAD test files made from short recipes, for Fusion, Inventor, SolidWorks, Creo, CATIA, NX, Solid Edge, Alibre Design and Onshape · type /volunteer to help
+- **Fixtures:** small, known CAD test files made from short recipes, for Fusion, Inventor, SolidWorks, Creo, CATIA, NX, Solid Edge, Alibre Design and Onshape · we build the FreeCAD and Onshape sets ourselves; volunteers run the other programs with live builders (Fusion, Inventor, SolidWorks, Solid Edge, Alibre Design; Creo, NX and CATIA builders still growing) · type /volunteer to help
 - **SolidCraft 98:** v1.2 · news in #solidcraft98-updates
 - **Discord invite:** <https://discord.gg/yTcseBEdeu>
 <!-- glance:end -->
