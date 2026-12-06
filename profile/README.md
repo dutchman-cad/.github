@@ -31,6 +31,7 @@ Dutchman CAD is a home for open CAD tools: moving designs between programs, test
 | [**Pilot**](https://github.com/dutchman-cad/pilot) | Helps small local language models drive SolidCraft and SolidCraft 98. Runs as `dutchman pilot`, or on its own. | [v0.1.0-beta.9 downloads](https://github.com/dutchman-cad/pilot/releases/tag/v0.1.0-beta.9); Windows, Linux (x64, ARM64) and macOS (Apple silicon) |
 | [**SolidCraft 98**](https://github.com/raykholo/solidcraft98) | Supports remote control with a tutor and can be driven by Pilot. | [v1.2 downloads](https://github.com/raykholo/solidcraft98/releases/tag/v1.2) |
 | [**Dutchman Link**](https://github.com/dutchman-cad/link) | Blender add-on. | Early prototype |
+| **Dutchman Print** | Tested on simulated printers only. | Unreleased |
 
 ## Install
 
@@ -41,6 +42,7 @@ Dutchman CAD is a home for open CAD tools: moving designs between programs, test
 - **Pilot**: [setup](https://github.com/dutchman-cad/pilot) and [v0.1.0-beta.9 downloads](https://github.com/dutchman-cad/pilot/releases/tag/v0.1.0-beta.9). Supports Windows, Linux (x64, ARM64) and macOS (Apple silicon), with SolidCraft and SolidCraft 98 support.
 - **SolidCraft 98**: [v1.2 downloads](https://github.com/raykholo/solidcraft98/releases/tag/v1.2).
 - **Dutchman Link**: [Blender add-on prototype](https://github.com/dutchman-cad/link).
+- **Dutchman Print**: unreleased; tested on simulated printers only.
 
 ## Principles
 
