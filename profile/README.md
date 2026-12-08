@@ -28,10 +28,10 @@ Dutchman CAD is a home for open CAD tools: moving designs between programs, test
 | [**Dutchman Convert**](https://github.com/dutchman-cad/dutchman) | Converts Fusion, Inventor, SolidWorks parts and assemblies, FreeCAD, Onshape, Creo, NX, Solid Edge, Alibre Design, OpenSCAD, CATIA, Rhino, ACIS, Creo View, and STEP into SolidCraft designs, keeping editable history where it maps. Writes experimental FreeCAD rebuild macros and converts FreeCAD TechDraw to SolidCraft drawings or DXF, Fusion tool libraries (.tools/.json) to CamCraft, and board inputs from Altium, KiCad, tscircuit (.circuit.json, or .tsx with the tscircuit CLI), and recognized Gerber fabrication ZIPs. See the [v0.5.1 supported formats](https://github.com/dutchman-cad/dutchman/blob/v0.5.1/docs/formats.md). | v0.5.1; desktop app and command line for Windows, macOS, and Linux |
 | [**Dutchman Electronics**](https://github.com/dutchman-cad/dutchman-electronics) | Converts Altium boards and projects, KiCad 9/10 boards, tscircuit boards (.circuit.json, or .tsx with the tscircuit CLI), and recognized Gerber fabrication ZIPs into SolidCraft assemblies with placed parts and board layers. | Electronics v0.2.0-rc.3 is bundled with Convert v0.5.1; [v0.3.0 is released](https://github.com/dutchman-cad/dutchman-electronics/releases) and available in Settings › Updates |
 | [**Fixtures**](https://dutchman-cad.github.io/fixtures/) | Small, known test files made from short recipes in the real CAD programs; volunteers contribute fixtures, and we generate the standard FreeCAD and Onshape sets, so the readers behind Dutchman Convert can be checked against ground truth. | Collecting; volunteers welcome |
-| [**Pilot**](https://github.com/dutchman-cad/pilot) | Helps small local language models drive SolidCraft and SolidCraft 98. Runs as `dutchman pilot`, or on its own. | [v0.1.0-beta.9 downloads](https://github.com/dutchman-cad/pilot/releases/tag/v0.1.0-beta.9); Windows, Linux (x64, ARM64) and macOS (Apple silicon) |
-| [**SolidCraft 98**](https://github.com/raykholo/solidcraft98) | Supports remote control with a tutor and can be driven by Pilot. | [v1.2 downloads](https://github.com/raykholo/solidcraft98/releases/tag/v1.2) |
+| [**Pilot**](https://github.com/dutchman-cad/pilot) | Helps small local language models drive SolidCraft, and SolidCraft 98 in a minimal way (SolidCraft 98 v1.2 or newer, started with `/REMOTE`, or `/REMOTE:ANY` when Pilot runs on another machine; [setup guide](https://github.com/dutchman-cad/pilot/blob/main/docs/solidcraft98.md)). Runs as `dutchman pilot`, or on its own. | [v0.1.0-beta.9 downloads](https://github.com/dutchman-cad/pilot/releases/tag/v0.1.0-beta.9); Windows, Linux (x64, ARM64) and macOS (Apple silicon) |
+| [**SolidCraft 98**](https://github.com/raykholo/solidcraft98) | A parody CAD program with a terminal edition (one-line install, then `sc98`) for Linux, macOS and Windows, plus the Windows ZIP, floppy image and other editions. Pilot can drive the Windows version through remote control; v1.2 is the minimum for that. | [v1.3.1 downloads and terminal install](https://github.com/raykholo/solidcraft98/releases/tag/v1.3.1) |
 | [**Dutchman Link**](https://github.com/dutchman-cad/link#install) | Blender add-on. | Early prototype |
-| **Dutchman Print** | Tested on simulated printers only. | Unreleased |
+| [**Dutchman Print**](https://github.com/dutchman-cad/print) | A separate companion to Convert, tested on simulated printers only. | Unreleased |
 
 ## Install
 
@@ -39,10 +39,10 @@ Dutchman CAD is a home for open CAD tools: moving designs between programs, test
 - **Scoop** (Windows): `scoop bucket add dutchman-cad https://github.com/dutchman-cad/scoop-bucket`, then `scoop install dutchman-cad/dutchman` or `scoop install dutchman-cad/dutchman-pilot`.
 - **Docker** (self-host, amd64 and arm64): `docker pull ghcr.io/dutchman-cad/dutchman` runs Dutchman Convert's browser converter or a watched folder on your own server or NAS ([Docker guide](https://github.com/dutchman-cad/dutchman/blob/main/docs/docker.md)).
 - **Convert**: [setup](https://github.com/dutchman-cad/dutchman) and [downloads](https://github.com/dutchman-cad/dutchman/releases/latest).
-- **Pilot**: [setup](https://github.com/dutchman-cad/pilot) and [v0.1.0-beta.9 downloads](https://github.com/dutchman-cad/pilot/releases/tag/v0.1.0-beta.9). Supports Windows, Linux (x64, ARM64) and macOS (Apple silicon), with SolidCraft and SolidCraft 98 support.
-- **SolidCraft 98**: [v1.2 downloads](https://github.com/raykholo/solidcraft98/releases/tag/v1.2).
+- **Pilot**: [setup](https://github.com/dutchman-cad/pilot) and [v0.1.0-beta.9 downloads](https://github.com/dutchman-cad/pilot/releases/tag/v0.1.0-beta.9). Supports Windows, Linux (x64, ARM64) and macOS (Apple silicon), with SolidCraft support and minimal SolidCraft 98 support (SolidCraft 98 v1.2 or newer, started with `/REMOTE` or `/REMOTE:ANY`; see the [setup guide](https://github.com/dutchman-cad/pilot/blob/main/docs/solidcraft98.md)).
+- **SolidCraft 98**: [v1.3.1 downloads](https://github.com/raykholo/solidcraft98/releases/tag/v1.3.1). The terminal edition installs with one line, shown in the release notes.
 - **Dutchman Link**: [Blender source install](https://github.com/dutchman-cad/link#install).
-- **Dutchman Print**: unreleased; tested on simulated printers only.
+- **Dutchman Print**: [separate repository](https://github.com/dutchman-cad/print); unreleased, tested on simulated printers only.
 
 ## Principles
 
