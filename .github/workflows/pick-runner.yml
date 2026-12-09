@@ -1,0 +1,46 @@
+# Reusable workflow: pick the runner for a job. Lives in dutchman-cad/.github/.github/workflows/pick-runner.yml (copy of this file).
+# A flyer runner that is offline made jobs queue for hours (Electronics 2026-12-09), so the opt-in needs a fallback. flyer-online-sync (server-setup, fleet VM,
+# every 2 min) writes the repo variable FLYER_ONLINE = the number of online, idle flyer runners; this job reads it (no API token needed) and answers
+# either ["self-hosted","flyer"] or "ubuntu-latest". FLYER=off (the existing repo switch) still sends everything to GitHub.
+#
+# Caller:
+#   jobs:
+#     pick:
+#       uses: dutchman-cad/.github/.github/workflows/pick-runner.yml@main
+#       with: { min_free: 1 }         # 4 keeps three slots for the queue, like Dutchman's flyer_spare
+#     test:
+#       needs: pick
+#       runs-on: ${{ fromJSON(needs.pick.outputs.runs_on) }}
+name: pick-runner
+on:
+  workflow_call:
+    inputs:
+      min_free:
+        type: number
+        default: 1
+    outputs:
+      runs_on:
+        description: JSON for runs-on
+        value: ${{ jobs.pick.outputs.runs_on }}
+permissions: {}
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    outputs:
+      runs_on: ${{ steps.p.outputs.runs_on }}
+    steps:
+      - id: p
+        env:
+          FLYER: ${{ vars.FLYER }}
+          ONLINE: ${{ vars.FLYER_ONLINE }}
+          MIN: ${{ inputs.min_free }}
+          FORK: ${{ github.event.pull_request.head.repo.fork }}
+        run: |
+          # a pull request from a fork never runs untrusted code on our self-hosted runner (convert lead's review)
+          if [ "${FORK:-false}" = true ]; then echo 'runs_on="ubuntu-latest"' >> "$GITHUB_OUTPUT"; echo "hosted: fork pull request"; exit 0; fi
+          if [ "${FLYER:-}" != off ] && [[ "${ONLINE:-}" =~ ^[0-9]+$ ]] && [ "$ONLINE" -ge "${MIN:-1}" ]; then
+            echo 'runs_on=["self-hosted","flyer"]' >> "$GITHUB_OUTPUT"; echo "flyer: $ONLINE online and idle"
+          else
+            echo 'runs_on="ubuntu-latest"' >> "$GITHUB_OUTPUT"; echo "hosted: FLYER=${FLYER:-} online=${ONLINE:-unset}"
+          fi
