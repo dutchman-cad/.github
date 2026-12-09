@@ -35,7 +35,10 @@ jobs:
           FLYER: ${{ vars.FLYER }}
           ONLINE: ${{ vars.FLYER_ONLINE }}
           MIN: ${{ inputs.min_free }}
+          FORK: ${{ github.event.pull_request.head.repo.fork }}
         run: |
+          # a pull request from a fork never runs untrusted code on our self-hosted runner (convert lead's review)
+          if [ "${FORK:-false}" = true ]; then echo 'runs_on="ubuntu-latest"' >> "$GITHUB_OUTPUT"; echo "hosted: fork pull request"; exit 0; fi
           if [ "${FLYER:-}" != off ] && [[ "${ONLINE:-}" =~ ^[0-9]+$ ]] && [ "$ONLINE" -ge "${MIN:-1}" ]; then
             echo 'runs_on=["self-hosted","flyer"]' >> "$GITHUB_OUTPUT"; echo "flyer: $ONLINE online and idle"
           else
