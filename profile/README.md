@@ -27,12 +27,12 @@ Dutchman CAD is a home for open CAD tools: moving designs between programs, test
 | Project | What it does | Status |
 |---|---|---|
 | [**Dutchman Convert**](https://github.com/dutchman-cad/dutchman) | Converts Fusion, Inventor, SolidWorks parts and assemblies, FreeCAD, Onshape, Creo, NX, Solid Edge, Alibre Design, OpenSCAD, CATIA, Rhino, ACIS, Creo View, and STEP into SolidCraft designs, keeping editable history where it maps. Writes experimental FreeCAD rebuild macros and converts FreeCAD TechDraw to SolidCraft drawings or DXF, Fusion tool libraries (.tools/.json) to CamCraft, and board inputs from Altium, KiCad, tscircuit (.circuit.json, or .tsx with the tscircuit CLI), and recognized Gerber fabrication ZIPs. See the [v0.5.1 supported formats](https://github.com/dutchman-cad/dutchman/blob/v0.5.1/docs/formats.md). | v0.5.1; desktop app and command line for Windows, macOS, and Linux |
-| [**Dutchman Electronics**](https://github.com/dutchman-cad/dutchman-electronics) | Converts Altium boards and projects, KiCad 9/10 boards, tscircuit boards (.circuit.json, or .tsx with the tscircuit CLI), and recognized Gerber fabrication ZIPs into SolidCraft assemblies with placed parts and board layers. | Electronics v0.2.0-rc.3 is bundled with Convert v0.5.1; [v0.4.0 is released](https://github.com/dutchman-cad/dutchman-electronics/releases) and available in Settings › Updates |
+| [**Dutchman Electronics**](https://github.com/dutchman-cad/dutchman-electronics) | Converts Altium boards and projects, KiCad 6–10 boards, tscircuit boards (.circuit.json, or .tsx with the tscircuit CLI), and recognized Gerber fabrication ZIPs into SolidCraft assemblies with placed parts and board layers. | Electronics v0.2.0-rc.3 is bundled with Convert v0.5.1; [v0.4.0 is released](https://github.com/dutchman-cad/dutchman-electronics/releases/tag/v0.4.0) and available in Settings › Updates; the separately updated module adds KiCad 6–10, Eagle/Fusion Electronics XML .brd, IPC-2581 revision C .xml, millimeter ODB++ folders or .zip/.tar/.tgz/.tar.gz, and Gerber fabrication sets in ZIP, tar or gzip archives |
 | [**Fixtures**](https://dutchman-cad.github.io/fixtures/) | Small, known test files made from short recipes in the real CAD programs; volunteers contribute fixtures, and we generate the standard FreeCAD and Onshape sets, so the readers behind Dutchman Convert can be checked against ground truth. | Collecting; volunteers welcome |
 | [**Pilot**](https://github.com/dutchman-cad/pilot) | Helps small local language models drive SolidCraft and SolidCraft 98. Runs as `dutchman pilot`, or on its own. | [v0.1.0-beta.9 downloads](https://github.com/dutchman-cad/pilot/releases/tag/v0.1.0-beta.9); Windows, Linux (x64, ARM64) and macOS (Apple silicon) |
 | [**SolidCraft 98**](https://github.com/raykholo/solidcraft98) | Supports remote control with a tutor and can be driven by Pilot. | [v1.2 downloads](https://github.com/raykholo/solidcraft98/releases/tag/v1.2) |
 | [**Dutchman Link**](https://github.com/dutchman-cad/link#install) | Blender add-on. | Early prototype |
-| **Dutchman Print** | Tested on simulated printers only. | Unreleased |
+| [**Dutchman Print**](https://github.com/dutchman-cad/print) | Tested on simulated printers only. | Unreleased |
 
 ## Install
 
@@ -43,7 +43,7 @@ Dutchman CAD is a home for open CAD tools: moving designs between programs, test
 - **Pilot**: [setup](https://github.com/dutchman-cad/pilot) and [v0.1.0-beta.9 downloads](https://github.com/dutchman-cad/pilot/releases/tag/v0.1.0-beta.9). Supports Windows, Linux (x64, ARM64) and macOS (Apple silicon), with SolidCraft and SolidCraft 98 support.
 - **SolidCraft 98**: [v1.2 downloads](https://github.com/raykholo/solidcraft98/releases/tag/v1.2).
 - **Dutchman Link**: [Blender source install](https://github.com/dutchman-cad/link#install).
-- **Dutchman Print**: unreleased; tested on simulated printers only.
+- [**Dutchman Print**](https://github.com/dutchman-cad/print): unreleased; tested on simulated printers only.
 
 ## Principles
 
