@@ -16,7 +16,7 @@ This is the one to get. It's free and open source.
 
 Open the app, drop in your design file, and open the result in SolidCraft. The report lists what didn't come across.
 
-**Onshape:** paste the document's link into Dutchman, no API key needed. It fetches the design through [CAD Lifeboat](https://github.com/cad-lifeboat/lifeboat), our companion app. If you don't have that yet, Dutchman gives you the download link.
+**Onshape:** paste the document's link into Dutchman, no API key needed. It fetches the design through [CAD Lifeboat](https://github.com/cad-lifeboat/lifeboat), a separate open-source app. If you don't have that yet, Dutchman gives you its download link.
 
 **Website:** <https://dutchmancad.xyz/> · **Questions, or a design that fails:** [our Discord](https://discord.gg/yTcseBEdeu) or [a GitHub issue](https://github.com/dutchman-cad/dutchman/issues/new/choose)
 
