@@ -16,7 +16,7 @@ This is the one to get. It's free and open source.
 
 Open the app, drop in your design file, and open the result in SolidCraft. The report lists what didn't come across.
 
-Your designs are in Onshape? Save them to your computer first with CAD Lifeboat.
+Your designs are in Onshape? Save them to your computer first with [CAD Lifeboat](https://github.com/cad-lifeboat/lifeboat).
 
 **Website:** <https://dutchmancad.xyz/> · **Questions, or a design that fails:** [our Discord](https://discord.gg/yTcseBEdeu) or [a GitHub issue](https://github.com/dutchman-cad/dutchman/issues/new/choose)
 
